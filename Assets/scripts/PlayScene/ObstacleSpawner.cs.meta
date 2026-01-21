@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 2e84da2ef54d5784183b3d654d7c394b
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - normalObstaclePrefab: {fileID: 9115996280824192389, guid: 8d3f89b01d0f8c541bae997efc936933, type: 3}
+  - pointObstaclePrefab: {fileID: 9115996280824192389, guid: 4c570f67ad04bd743ad67e2ea4031165, type: 3}
+  - player: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

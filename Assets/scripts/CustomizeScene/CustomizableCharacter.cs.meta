@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: dc43f8ad036220e4ea46c56bc7c2589a
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - _character: {fileID: 11400000, guid: bf878d8db8a2b4340b6b9b037364ab90, type: 2}
+  - _sandwichData: {fileID: 11400000, guid: c003a9ecdca913f4c8649814d59b04bc, type: 2}
+  - colliderData: {fileID: 11400000, guid: 5813d5120968046428bff50c5b143115, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
